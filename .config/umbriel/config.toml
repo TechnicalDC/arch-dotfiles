@@ -113,6 +113,7 @@ enabled = false
 # Use "negotiated" to hide bars on Wayland windows that do not negotiate decorations.
 # Use "forced" to always show bars, or "off" to hide them. Window rules can override this.
 # height = 28
+# title_align = "center"
 font = "Geist 10"
 # button_position = "right" # or "left"
 # buttons = ["minimize", "maximize", "close"] # From the title outward; leave one out to hide it.
