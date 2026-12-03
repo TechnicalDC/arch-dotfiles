@@ -92,15 +92,15 @@ config.default_cwd                                 = '/home/dilip/'
 config.default_domain                              = "local"
 config.default_workspace                           = "default"
 config.term                                        = "xterm"
-config.font                                        = wezterm.font 'SpaceMono Nerd Font'
+config.font                                        = wezterm.font 'Iosevka DC Slab Mono'
 config.line_height                                 = 1.25
-config.font_size                                   = 12
+config.font_size                                   = 14
 config.font_rules                                  = {
    {
       intensity = 'Bold',
       italic = false,
       font = wezterm.font {
-         family = 'SpaceMono Nerd Font',
+         family = 'Iosevka DC Slab Mono',
          weight = 'Bold',
          italic = false,
       },
@@ -111,7 +111,7 @@ config.font_rules                                  = {
       intensity = 'Bold',
       italic = true,
       font = wezterm.font {
-         family = 'SpaceMono Nerd Font',
+         family = 'Iosevka DC Slab Mono',
          weight = 'Bold',
          italic = true,
       },
@@ -122,7 +122,7 @@ config.font_rules                                  = {
       intensity = 'Normal',
       italic = true,
       font = wezterm.font {
-         family = 'SpaceMono Nerd Font',
+         family = 'Iosevka DC Slab Mono',
          italic = true,
       },
    },

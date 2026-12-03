@@ -1,6 +1,6 @@
 include noctaliarc
 
-set font "GoogleSans Nerd Font Propo Text 13"
+set font "Iosevka DC Slab 13"
 
 # settings
 set window-height         700
