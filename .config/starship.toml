@@ -2,6 +2,8 @@
 palette = "noctalia"
 
 format = """
+$env_var\
+$os\
 $username\
 $hostname\
 $directory\
@@ -12,42 +14,56 @@ $cmd_duration\
 $line_break\
 $character"""
 
+[env_var]
+symbol = "╭╴"
+variable = 'SHELL'
+format = "$symbol"
+disabled = false
+
 [directory]
 style = "blue"
+format = '[//](black bold) [$path]($style) '
 
 [character]
-success_symbol = "[>](purple)"
-error_symbol = "[>](red)"
-vimcmd_symbol = "[<](green)"
+success_symbol = "╰╴[](green)"
+error_symbol = "╰╴[](red)"
+vimcmd_symbol = "╰╴[](purple)"
+
+[os]
+format = '[$symbol](bold magenta) '   
+disabled = false
+
+[os.symbols]
+Windows = ' '
+Arch = '󰣇'
+Fedora = ''
+Ubuntu = ''
+Macos = '󰀵'
+Unknown = '󰠥'
+
+# Shows the username
+[username]
+style_user = 'green bold'
+style_root = 'red bold'
+format = '[//](black bold) [$user](green) ' # 2883ff
+disabled = false
+show_always = true
 
 [git_branch]
-format = "[$branch]($style)"
+format = "[//](black bold) [$branch]($style) "
 style = "bright-black"
 
 [git_status]
-format = "[[(*$conflicted$untracked$modified$staged$renamed$deleted)](218) ($ahead_behind$stashed)]($style)"
+format = "[//](black bold) [[(*$conflicted$untracked$modified$staged$renamed$deleted)](218) ($ahead_behind$stashed)]($style) "
 style = "cyan"
-conflicted = "​"
-untracked = "​"
-modified = "​"
-staged = "​"
-renamed = "​"
-deleted = "​"
-stashed = "≡"
 
 [git_state]
-format = '\([$state( $progress_current/$progress_total)]($style)\) '
+format = '[//](black bold) \([$state( $progress_current/$progress_total)]($style)\) '
 style = "bright-black"
 
 [cmd_duration]
-format = "[$duration]($style) "
+format = "[//](black bold) [$duration]($style) "
 style = "yellow"
-
-[python]
-format = "[$virtualenv]($style) "
-style = "bright-black"
-detect_extensions = []
-detect_files = []
 
 # >>> NOCTALIA STARSHIP PALETTE >>>
 # Noctalia Starship Palette
