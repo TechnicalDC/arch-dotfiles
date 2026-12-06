@@ -207,8 +207,9 @@ numlock_toggle = true
 
 # Applications and session
 "Mod+Return" = { action = "spawn kitty", repeat = false }
-"Mod+Shift+Return" = { action = "spawn zen-browser", repeat = false }
-"Mod+D" = "spawn noctalia msg panel-toggle launcher"
+"Mod+Shift+Return" = { action = "spawn noctalia msg panel-toggle launcher", repeat = false }
+"Mod+B" = { action = "spawn zen-browser", repeat = false }
+"Mod+E" = { action = "spawn emacs", repeat = false }
 "Mod+Q" = { action = "window-close", repeat = false }
 "Mod+Shift+Q" = "spawn noctalia msg panel-toggle session"
 "Mod+W" = "spawn noctalia msg panel-toggle wallpaper"

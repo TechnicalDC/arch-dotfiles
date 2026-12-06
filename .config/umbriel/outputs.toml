@@ -6,4 +6,5 @@
 position = [1536, 0]
 
 [output."Chimei Innolux Corporation 0x1553 Unknown"]
+enabled = true
 position = [0, 0]
