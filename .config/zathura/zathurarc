@@ -1,6 +1,6 @@
 include noctaliarc
 
-set font "Iosevka DC Slab 13"
+set font "Space Grotesk 14"
 
 # settings
 set window-height         700
