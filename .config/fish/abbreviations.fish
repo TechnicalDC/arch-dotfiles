@@ -16,6 +16,7 @@ abbr remove "sudo pacman -R"
 abbr mv 'mv -i'
 abbr rm 'rm -i'
 abbr cp 'cp -i'
+# alias nopen='nvim $(fzf)'
 alias zf='z $(fd -t d | fzf --preview "ls -l {}")'
 alias ff='fastfetch --config examples/27.jsonc'
 

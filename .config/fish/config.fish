@@ -50,3 +50,4 @@ end
 zoxide init fish | source
 starship init fish | source
 # enable_transience
+fastfetch --config examples/27.jsonc
