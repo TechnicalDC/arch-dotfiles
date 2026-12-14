@@ -1,79 +1,79 @@
 [colors]
 ansi = [
-    "#26233a",
-    "#eb6f92",
-    "#31748f",
-    "#f6c177",
-    "#9ccfd8",
-    "#c4a7e7",
-    "#ebbcba",
-    "#e0def4",
+    "#494d64",
+    "#ed8796",
+    "#a6da95",
+    "#eed49f",
+    "#8aadf4",
+    "#f5bde6",
+    "#8bd5ca",
+    "#b8c0e0",
 ]
-background = "#191724"
+background = "#24273a"
 brights = [
-    "#6e6a86",
-    "#eb6f92",
-    "#3e8fb0",
-    "#f6c177",
-    "#9ccfd8",
-    "#c4a7e7",
-    "#ea9a97",
-    "#e0def4",
+    "#5b6078",
+    "#ed8796",
+    "#a6da95",
+    "#eed49f",
+    "#8aadf4",
+    "#f5bde6",
+    "#8bd5ca",
+    "#a5adcb",
 ]
-compose_cursor = "#e0def4"
-cursor_bg = "#e0def4"
-cursor_border = "#e0def4"
-cursor_fg = "#232136"
-foreground = "#e0def4"
-scrollbar_thumb = "#6e6a86"
-selection_bg = "#6e6a86"
-selection_fg = "#e0def4"
-split = "#6e6a86"
-visual_bell = "#26233a"
+compose_cursor = "#b7bdf8"
+cursor_bg = "#b7bdf8"
+cursor_border = "#b7bdf8"
+cursor_fg = "#24273a"
+foreground = "#cad3f5"
+scrollbar_thumb = "#5b6078"
+selection_bg = "#5b6078"
+selection_fg = "#cad3f5"
+split = "#5b6078"
+visual_bell = "#494d64"
 
 [colors.indexed]
-16 = "#f6c177"
-17 = "#e0def4"
+16 = "#f5bde6"
+17 = "#b7bdf8"
 
 [colors.tab_bar]
-background = "#191724"
-inactive_tab_edge = "#6e6a86"
+background = "#24273a"
+inactive_tab_edge = "#5b6078"
 
 [colors.tab_bar.active_tab]
-bg_color = "#c4a7e7"
-fg_color = "#191724"
+bg_color = "#b7bdf8"
+fg_color = "#24273a"
 intensity = "Normal"
 italic = false
 strikethrough = false
 underline = "None"
 
 [colors.tab_bar.inactive_tab]
-bg_color = "#191724"
-fg_color = "#e0def4"
+bg_color = "#24273a"
+fg_color = "#cad3f5"
 intensity = "Normal"
 italic = false
 strikethrough = false
 underline = "None"
 
 [colors.tab_bar.inactive_tab_hover]
-bg_color = "#191724"
-fg_color = "#e0def4"
+bg_color = "#24273a"
+fg_color = "#cad3f5"
 intensity = "Normal"
 italic = false
 strikethrough = false
 underline = "None"
 
 [colors.tab_bar.new_tab]
-bg_color = "#6e6a86"
-fg_color = "#e0def4"
+bg_color = "#5b6078"
+fg_color = "#cad3f5"
 intensity = "Normal"
 italic = false
 strikethrough = false
 underline = "None"
 
 [colors.tab_bar.new_tab_hover]
-bg_color = "#6e6a86"
-fg_color = "#e0def4"
+bg_color = "#5b6078"
+fg_color = "#cad3f5"
 intensity = "Normal"
 italic = false
 strikethrough = false
