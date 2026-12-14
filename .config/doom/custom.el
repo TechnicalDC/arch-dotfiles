@@ -7,7 +7,9 @@
  '(org-agenda-files
    '("/home/dilip/orgfiles/journal.org" "/home/dilip/orgfiles/meetings.org"
      "/home/dilip/orgfiles/notes.org" "/home/dilip/orgfiles/tasks.org"
-     "/home/dilip/orgfiles/todo.org" "/home/dilip/orgfiles/journal/2026-09.org")))
+     "/home/dilip/orgfiles/todo.org" "/home/dilip/orgfiles/journal/%<%Y-%m>.org"
+     "/home/dilip/orgfiles/journal/%Y-%m.org"
+     "/home/dilip/orgfiles/journal/2026-10.org")))
 (custom-set-faces
  ;; custom-set-faces was added by Custom.
  ;; If you edit it by hand, you could mess it up, so be careful.
