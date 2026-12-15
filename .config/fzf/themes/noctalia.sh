@@ -1,19 +1,19 @@
 fzf_theme_opts="\
---color=bg+:#363a4f
---color=bg:#24273a
---color=spinner:#b7bdf8
---color=hl:#ed8796
---color=fg:#cad3f5
---color=header:#ed8796
---color=info:#b7bdf8
---color=pointer:#b7bdf8
---color=marker:#a5adcb
---color=fg+:#cad3f5
---color=prompt:#b7bdf8
---color=hl+:#ed8796
---color=selected-bg:#494d64
---color=border:#5b6078
---color=label:#cad3f5"
+--color=bg+:#313244
+--color=bg:#1e1e2e
+--color=spinner:#f5e0dc
+--color=hl:#f38ba8
+--color=fg:#cdd6f4
+--color=header:#f38ba8
+--color=info:#cba6f7
+--color=pointer:#f5e0dc
+--color=marker:#a6adc8
+--color=fg+:#cdd6f4
+--color=prompt:#cba6f7
+--color=hl+:#f38ba8
+--color=selected-bg:#45475a
+--color=border:#585b70
+--color=label:#cdd6f4"
 
 # Split FZF_DEFAULT_OPTS into shell words and drop previous --color
 # options, keeping every other user option. Quoted values and # comments
