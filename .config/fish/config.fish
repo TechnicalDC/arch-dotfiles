@@ -10,6 +10,7 @@ set --export BROWSER "zen-browser"
 set --export THEME "catppuccin"
 set --export PATH  $PATH $HOME/.scripts/
 set --export PATH  $PATH $HOME/.local/bin/
+set --export PATH  $PATH $HOME/.local/share/nvim/lazy/org.nvim/bin/
 set --export PATH  $PATH $HOME/.cargo/bin/
 set --export PATH  $PATH $HOME/go/bin/
 set --export PATH  $PATH $HOME/.config/emacs/bin/
@@ -50,4 +51,4 @@ end
 zoxide init fish | source
 starship init fish | source
 # enable_transience
-fastfetch --config examples/27.jsonc
+# fastfetch --config examples/27.jsonc
