@@ -47,8 +47,8 @@ Doom exposes five (optional) variables for controlling fonts in Doom:
 (if (string= system-name "archlinux")
        (setq doom-font (font-spec :family "SpaceMono Nerd Font" :size 18)
              doom-variable-pitch-font (font-spec :family "Space Grotesk" :size 18))
-       (setq doom-font (font-spec :family "Space Mono" :size 22)
-             doom-variable-pitch-font (font-spec :family "Space Grotesk" :size 22)))
+       (setq doom-font (font-spec :family "GoogleSansCode Nerd Font Mono" :size 24)
+             doom-variable-pitch-font (font-spec :family "Google Sans" :size 24)))
 
 (after! doom-theme
   (setq doom-themes-enable-bold t

@@ -1,5 +1,6 @@
 require("full-border"):setup({
-	set = "rounded"
+	-- Available values: "plain", "rounded"
+	set = "rounded",
 })
 
 -- YATLINE {{{
