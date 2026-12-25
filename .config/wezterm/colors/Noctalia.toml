@@ -32,7 +32,7 @@ split = "#585b70"
 visual_bell = "#45475a"
 
 [colors.indexed]
-16 = "#b4befe"
+16 = "#89b4fa"
 17 = "#f5e0dc"
 
 [colors.tab_bar]
@@ -40,7 +40,7 @@ background = "#1e1e2e"
 inactive_tab_edge = "#585b70"
 
 [colors.tab_bar.active_tab]
-bg_color = "#cba6f7"
+bg_color = "#74c7ec"
 fg_color = "#1e1e2e"
 intensity = "Normal"
 italic = false
