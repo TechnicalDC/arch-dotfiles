@@ -102,10 +102,16 @@ drag_opacity = 0.75
 opaque_fullscreen = true
 
 [appearance.blur]
-radius = 3
+enabled = true
+radius = 5
+passes = 4
+noise = 0.3
+brightness = 1
+saturation  = 0.8
+contrast = 1
 
 [appearance.shadow]
-enabled = false
+enabled = true
 
 # Optional title bar with modifier-free dragging and floating frame resizing.
 [appearance.title_bar]
@@ -221,6 +227,10 @@ numlock_toggle = true
 "Mod+Period" = "spawn luciole"
 "Print" = "spawn noctalia msg screenshot-fullscreen"
 "Shift+Print" = "spawn noctalia msg screenshot-region"
+"Alt+Tab" = "spawn noctalia msg window-switcher hold current"
+"Alt+Shift+Tab" = "spawn noctalia msg window-switcher hold reverse current"
+"Mod+Tab" = "spawn noctalia msg window-switcher hold"
+"Mod+Shift+Tab" = "spawn noctalia msg window-switcher hold reverse"
 
 # Media, volume and brightness keys from any input device, routed through the
 # Noctalia shell so its OSDs show. Safe while the session is locked.
@@ -268,8 +278,7 @@ numlock_toggle = true
 "Mod+Alt+Left" = "column-focus-tab-previous"
 "Mod+WheelUp" = "window-focus-left"
 "Mod+WheelDown" = "window-focus-right"
-"Mod+O" = { action = "overview-toggle", repeat = false }
-"Mod+Shift+O" = { action = "overview-toggle spread", repeat = false }
+"Mod+O" = { action = "overview-toggle spread", repeat = false }
 
 # Workspaces
 # Move the whole workspace, retaining its name, layout, and windows.
@@ -301,7 +310,6 @@ numlock_toggle = true
 "Mod+Shift+Space" = { action = "window-move-to-scratchpad", repeat = false }
 "Mod+Space" = "scratchpad-toggle"
 "Mod+Ctrl+Space" = { action = "window-restore-from-scratchpad", repeat = false }
-"Mod+Tab" = "scratchpad-focus-next"
 
 # ==============================================================================
 # Layout
@@ -356,6 +364,7 @@ max_tabs = 6            # show at most 6 slots; more tabs scroll
 # moves anything behind them.
 [[window_rule]]
 blur = true
+opacity = 0.8
 
 [[window_rule]]
 match.app_id = "^dev.noctalia.Noctalia$"
@@ -382,6 +391,7 @@ default_pinned = true
 [[window_rule]]
 match.app_id = "zen"
 default_maximize = true
+opacity = 1
 
 # Keep one application's modal dialogs as ordinary windows.
 [[window_rule]]
@@ -389,6 +399,7 @@ match.app_id = "^gimp"
 match.is_dialog = true
 attach_to_parent = false
 default_maximize = true
+opacity = 1
 
 # Named scratchpads can launch an application when toggled while empty.
 # [[scratchpad]]
