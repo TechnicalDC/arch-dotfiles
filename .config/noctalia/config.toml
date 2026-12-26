@@ -2,3 +2,8 @@
 [theme.templates.user.luciole]
 input_path  = "/usr/share/luciole/templates/colors.toml"   # <prefix>/share/... for local builds
 output_path = "$XDG_CONFIG_HOME/luciole/colors.toml"
+
+
+[theme.templates.user.tmux]
+input_path  = "$XDG_CONFIG_HOME/noctalia/templates/tmux.conf"   # <prefix>/share/... for local builds
+output_path = "$XDG_CONFIG_HOME/tmux/themes/noctalia.conf"
