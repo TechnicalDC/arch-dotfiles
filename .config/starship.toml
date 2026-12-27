@@ -25,9 +25,9 @@ style = "blue"
 format = '[//](black bold) [$path]($style) '
 
 [character]
-success_symbol = "╰╴[](green)"
-error_symbol = "╰╴[](red)"
-vimcmd_symbol = "╰╴[](purple)"
+success_symbol = "╰╴[](green)"
+error_symbol = "╰╴[](red)"
+vimcmd_symbol = "╰╴[](purple)"
 
 [os]
 format = '[$symbol](bold magenta) '   
