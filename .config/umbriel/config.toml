@@ -22,7 +22,7 @@ files = [
 	]
 
 [include.optional]
-files = ["noctalia.toml"]
+files = ["noctalia-shaders.toml", "noctalia.toml"]
 
 # ==============================================================================
 # Environment
@@ -97,7 +97,7 @@ focus_at_startup = true
 prefer_no_csd = true
 border_width = 2
 outer_border_width = 0
-corner_radius = 10
+corner_radius = 20
 drag_opacity = 0.75
 opaque_fullscreen = true
 

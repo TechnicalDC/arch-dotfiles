@@ -6,6 +6,7 @@ local mux = wezterm.mux
 local resize_step = 5
 local shell = os.getenv('SHELL')
 local theme = wezterm.plugin.require('https://github.com/neapsix/wezterm').main
+-- local fonts = require("fonts")
 
 local direction_keys = {
    Left = 'h',
@@ -86,47 +87,48 @@ if wezterm.config_builder then
    config = wezterm.config_builder()
 end
 
+	config.font                                        = wezterm.font 'GoogleSansCode Nerd Font Mono'
+	config.line_height                                 = 1.25
+	config.font_size                                   = 14
+	config.font_rules                                  = {
+		{
+			intensity = 'Bold',
+			italic = false,
+			font = wezterm.font {
+				family = 'GoogleSansCode Nerd Font Mono',
+				weight = 'Bold',
+				italic = false,
+			},
+		},
+
+		-- Bold-and-italic
+		{
+			intensity = 'Bold',
+			italic = true,
+			font = wezterm.font {
+				family = 'GoogleSansCode Nerd Font Mono',
+				weight = 'Bold',
+				italic = true,
+			},
+		},
+
+		-- normal-intensity-and-italic
+		{
+			intensity = 'Normal',
+			italic = true,
+			font = wezterm.font {
+				family = 'GoogleSansCode Nerd Font Mono',
+				italic = true,
+			},
+		},
+	}
+
 config.enable_wayland                              = true
 config.default_prog                                = { shell }
 config.default_cwd                                 = '/home/dilip/'
 config.default_domain                              = "local"
 config.default_workspace                           = "default"
 config.term                                        = "xterm"
-config.font                                        = wezterm.font 'Iosevka DC Slab Mono'
-config.line_height                                 = 1.25
-config.font_size                                   = 14
-config.font_rules                                  = {
-   {
-      intensity = 'Bold',
-      italic = false,
-      font = wezterm.font {
-         family = 'Iosevka DC Slab Mono',
-         weight = 'Bold',
-         italic = false,
-      },
-   },
-
-   -- Bold-and-italic
-   {
-      intensity = 'Bold',
-      italic = true,
-      font = wezterm.font {
-         family = 'Iosevka DC Slab Mono',
-         weight = 'Bold',
-         italic = true,
-      },
-   },
-
-   -- normal-intensity-and-italic
-   {
-      intensity = 'Normal',
-      italic = true,
-      font = wezterm.font {
-         family = 'Iosevka DC Slab Mono',
-         italic = true,
-      },
-   },
-}
 config.default_cursor_style                        = 'SteadyBlock'
 config.underline_position                          = "200%"
 config.underline_thickness                         = "200%"
