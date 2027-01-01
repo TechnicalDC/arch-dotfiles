@@ -30,15 +30,9 @@ gui:
   showIcons: false
   spinner:
     frames:
-     - '⠋'
-     - '⠙'
-     - '⠹'
-     - '⠸'
-     - '⠼'
-     - '⠴'
-     - '⠦'
-     - '⠧'
-     - '⠇'
-     - '⠏'
+      - ●∙∙
+      - ∙●∙
+      - ∙∙●
+      - ∙●∙
 git:
   parseEmoji: true
