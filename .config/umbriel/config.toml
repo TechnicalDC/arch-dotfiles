@@ -105,7 +105,7 @@ opaque_fullscreen = true
 enabled = true
 radius = 5
 passes = 4
-noise = 0.3
+noise = 0.0
 brightness = 1
 saturation  = 0.8
 contrast = 1
@@ -190,6 +190,12 @@ font = "Google Sans 10"
 #
 [input.keyboard]
 numlock_toggle = true
+
+[input.touchpad]
+natural_scroll = true
+
+[input.mouse]
+natural_scroll = false
 
 # Focus can follow the pointer across tiled, floating, and pinned windows.
 #
