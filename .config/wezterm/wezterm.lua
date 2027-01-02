@@ -87,41 +87,41 @@ if wezterm.config_builder then
    config = wezterm.config_builder()
 end
 
-	config.font                                        = wezterm.font 'GoogleSansCode Nerd Font Mono'
-	config.line_height                                 = 1.25
-	config.font_size                                   = 14
-	config.font_rules                                  = {
-		{
-			intensity = 'Bold',
+config.font                                        = wezterm.font 'Maple Mono NF'
+config.line_height                                 = 1.2
+config.font_size                                   = 13
+config.font_rules                                  = {
+	{
+		intensity = 'Bold',
+		italic = false,
+		font = wezterm.font {
+			family = 'Maple Mono NF',
+			weight = 'Bold',
 			italic = false,
-			font = wezterm.font {
-				family = 'GoogleSansCode Nerd Font Mono',
-				weight = 'Bold',
-				italic = false,
-			},
 		},
+	},
 
-		-- Bold-and-italic
-		{
-			intensity = 'Bold',
+	-- Bold-and-italic
+	{
+		intensity = 'Bold',
+		italic = true,
+		font = wezterm.font {
+			family = 'Maple Mono NF',
+			weight = 'Bold',
 			italic = true,
-			font = wezterm.font {
-				family = 'GoogleSansCode Nerd Font Mono',
-				weight = 'Bold',
-				italic = true,
-			},
 		},
+	},
 
-		-- normal-intensity-and-italic
-		{
-			intensity = 'Normal',
+	-- normal-intensity-and-italic
+	{
+		intensity = 'Normal',
+		italic = true,
+		font = wezterm.font {
+			family = 'Maple Mono NF',
 			italic = true,
-			font = wezterm.font {
-				family = 'GoogleSansCode Nerd Font Mono',
-				italic = true,
-			},
 		},
-	}
+	},
+}
 
 config.enable_wayland                              = true
 config.default_prog                                = { shell }
@@ -159,31 +159,31 @@ config.hyperlink_rules                             = wezterm.default_hyperlink_r
 config.pane_focus_follows_mouse                    = false
 config.default_mux_server_domain                   = "local"
 config.skip_close_confirmation_for_processes_named = {
-   'bash',
-   'sh',
-   'zsh',
-   'fish',
-   'starship',
-   'zoxide',
-   'nu',
-   'cmd.exe',
-   'pwsh.exe',
-   'powershell.exe',
+	'bash',
+	'sh',
+	'zsh',
+	'fish',
+	'starship',
+	'zoxide',
+	'nu',
+	'cmd.exe',
+	'pwsh.exe',
+	'powershell.exe',
 }
 config.command_palette_font_size = config.font_size
 config.char_select_font_size     = config.font_size
 config.window_background_opacity = 1.0
 config.win32_system_backdrop = 'Acrylic'
 config.inactive_pane_hsb         = {
-   saturation = 1.0,
-   brightness = 1.0,
+	saturation = 1.0,
+	brightness = 1.0,
 }
 
 config.window_padding = {
-   left   = 20,
-   right  = 20,
-   top    = 20,
-   bottom = 20,
+	left   = 20,
+	right  = 20,
+	top    = 20,
+	bottom = 20,
 }
 config.launch_menu = launch_items
 -- config.ssh_backend = "Ssh2"
@@ -192,16 +192,16 @@ config.launch_menu = launch_items
 -- }}}
 
 -- KEYBINDINGS {{{
-config.leader = { key = 'a', mods = 'CTRL', timeout_milliseconds = 1000 }
+	config.leader = { key = 'a', mods = 'CTRL', timeout_milliseconds = 1000 }
 
-require("keybindings").apply_to_config(config, { })
---    { action = action.DecreaseFontSize,                                  mods =       'CTRL',    key =     '-' },
---    { action = action.IncreaseFontSize,                                  mods =       'CTRL',    key =     '=' },
---    { action = action.ResetFontSize,                                     mods =       'CTRL',    key =     '0' },
---    { action = action.ShowLauncherArgs {flags="FUZZY|DOMAINS",           title = " Domains "},   mods =	'CTRL|SHIFT', key =		'A' },
---    { action = action.ShowLauncherArgs {flags="FUZZY|WORKSPACES",        title = " Workspace "}, mods =	'CTRL|SHIFT', key =		'W' },
---    -- { action = action.ShowLauncherArgs {flags="FUZZY|LAUNCH_MENU_ITEMS", title = " Launcher "},  mods =	'CTRL|SHIFT', key =		'?' },
+	require("keybindings").apply_to_config(config, { })
+	--    { action = action.DecreaseFontSize,                                  mods =       'CTRL',    key =     '-' },
+	--    { action = action.IncreaseFontSize,                                  mods =       'CTRL',    key =     '=' },
+	--    { action = action.ResetFontSize,                                     mods =       'CTRL',    key =     '0' },
+	--    { action = action.ShowLauncherArgs {flags="FUZZY|DOMAINS",           title = " Domains "},   mods =	'CTRL|SHIFT', key =		'A' },
+	--    { action = action.ShowLauncherArgs {flags="FUZZY|WORKSPACES",        title = " Workspace "}, mods =	'CTRL|SHIFT', key =		'W' },
+	--    -- { action = action.ShowLauncherArgs {flags="FUZZY|LAUNCH_MENU_ITEMS", title = " Launcher "},  mods =	'CTRL|SHIFT', key =		'?' },
 
--- and finally, return the configuration to wezterm
-config.color_scheme = "Noctalia"
-return config
+	-- and finally, return the configuration to wezterm
+	config.color_scheme = "pollen-theme"
+	return config

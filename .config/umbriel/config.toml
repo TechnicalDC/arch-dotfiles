@@ -22,7 +22,7 @@ files = [
 	]
 
 [include.optional]
-files = ["noctalia-shaders.toml", "noctalia.toml"]
+files = ["pollen-theme.toml"]
 
 # ==============================================================================
 # Environment
@@ -35,7 +35,7 @@ MOZ_ENABLE_WAYLAND = "0"
 # Optional session examples. XWayland support is enabled by default.
 # https://docs.noctalia.dev/umbriel/configuration/#general
 [general]
-autostart = ["noctalia"]
+# autostart = ["noctalia"]
 show_cheatsheet = false
 # xwayland = false
 # Sharp X11 apps and games on scaled outputs; they see physical resolutions.
@@ -96,7 +96,8 @@ focus_at_startup = true
 [appearance]
 prefer_no_csd = true
 border_width = 2
-outer_border_width = 0
+# corner_shape = "circular"
+outer_border_width = 8
 corner_radius = 20
 drag_opacity = 0.75
 opaque_fullscreen = true
@@ -120,7 +121,7 @@ enabled = true
 # Use "forced" to always show bars, or "off" to hide them. Window rules can override this.
 # height = 28
 # title_align = "center"
-font = "Google Sans 10"
+font = "Nunito 10"
 # button_position = "right" # or "left"
 # buttons = ["minimize", "maximize", "close"] # From the title outward; leave one out to hide it.
 # button_corner_radius = -1 # Follow the window's corner_radius; 0 makes square buttons.
@@ -219,36 +220,36 @@ natural_scroll = false
 
 # Applications and session
 "Mod+Return" = { action = "spawn kitty", repeat = false }
-"Mod+D" = { action = "spawn noctalia msg panel-toggle launcher", repeat = false }
+"Mod+D" = { action = "spawn pollen-msg panel-toggle launcher", repeat = false }
 "Mod+Shift+Return" = { action = "spawn zen-browser", repeat = false }
 "Mod+E" = { action = "spawn emacs", repeat = false }
 "Mod+Q" = { action = "window-close", repeat = false }
-"Mod+Shift+Q" = "spawn noctalia msg panel-toggle session"
-"Mod+W" = "spawn noctalia msg panel-toggle wallpaper"
-"Mod+Shift+W" = "spawn noctalia msg panel-toggle noctalia/wallhaven:browser"
+"Mod+Shift+Q" = "spawn pollen-msg panel-toggle session"
+"Mod+W" = "spawn pollen-msg panel-toggle wallpaper"
+"Mod+Shift+W" = "spawn pollen-msg panel-toggle noctalia/wallhaven:browser"
 # "Mod+Escape" = "session-quit"
 "Mod+Shift+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
 "Mod+Shift+Slash" = { action = "cheatsheet-toggle" }
-"Mod+Comma" = "spawn noctalia msg settings-toggle"
+"Mod+Comma" = "spawn pollen-msg settings-toggle"
 "Mod+Period" = "spawn luciole"
-"Print" = "spawn noctalia msg screenshot-fullscreen"
-"Shift+Print" = "spawn noctalia msg screenshot-region"
-"Alt+Tab" = "spawn noctalia msg window-switcher hold current"
-"Alt+Shift+Tab" = "spawn noctalia msg window-switcher hold reverse current"
-"Mod+Tab" = "spawn noctalia msg window-switcher hold"
-"Mod+Shift+Tab" = "spawn noctalia msg window-switcher hold reverse"
+"Print" = "spawn pollen-msg screenshot-fullscreen"
+"Shift+Print" = "spawn pollen-msg screenshot-region"
+"Alt+Tab" = "spawn pollen-msg window-switcher hold current"
+"Alt+Shift+Tab" = "spawn pollen-msg window-switcher hold reverse current"
+"Mod+Tab" = "spawn pollen-msg window-switcher hold"
+"Mod+Shift+Tab" = "spawn pollen-msg window-switcher hold reverse"
 
 # Media, volume and brightness keys from any input device, routed through the
 # Noctalia shell so its OSDs show. Safe while the session is locked.
 # https://docs.noctalia.dev/noctalia/compositor-settings/umbriel
-"XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up", allow_when_locked = true }
-"XF86AudioLowerVolume" = { action = "spawn noctalia msg volume-down", allow_when_locked = true }
-"XF86AudioMute" = { action = "spawn noctalia msg volume-mute", allow_when_locked = true, repeat = false }
-"XF86AudioPlay" = { action = "spawn noctalia msg media toggle", allow_when_locked = true, repeat = false }
-"XF86AudioNext" = { action = "spawn noctalia msg media next", allow_when_locked = true }
-"XF86AudioPrev" = { action = "spawn noctalia msg media previous", allow_when_locked = true }
-"XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up", allow_when_locked = true }
-"XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_locked = true }
+"XF86AudioRaiseVolume" = { action = "spawn pollen-msg volume-up", allow_when_locked = true }
+"XF86AudioLowerVolume" = { action = "spawn pollen-msg volume-down", allow_when_locked = true }
+"XF86AudioMute" = { action = "spawn pollen-msg volume-mute", allow_when_locked = true, repeat = false }
+"XF86AudioPlay" = { action = "spawn pollen-msg media toggle", allow_when_locked = true, repeat = false }
+"XF86AudioNext" = { action = "spawn pollen-msg media next", allow_when_locked = true }
+"XF86AudioPrev" = { action = "spawn pollen-msg media previous", allow_when_locked = true }
+"XF86MonBrightnessUp" = { action = "spawn pollen-msg brightness-up", allow_when_locked = true }
+"XF86MonBrightnessDown" = { action = "spawn pollen-msg brightness-down", allow_when_locked = true }
 
 # Focus and movement
 "Mod+Left" = "window-focus-left"
@@ -351,7 +352,6 @@ default_extent_fraction = 0.5
 # middle_click_closes = true
 #
 [appearance.tab_bar]
-style = "titles"         # "indicator" draws thin slots without titles
 height = 24
 gap = -1                 # space between bar and window; -1 follows layout.gap
 font = "Geist 12"
